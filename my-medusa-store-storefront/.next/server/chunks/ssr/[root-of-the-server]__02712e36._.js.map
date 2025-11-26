@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 28, "column": 0}, "map": {"version":3,"sources":["file:///D:/Laragon/laragon/www/my-medusa-store-storefront/src/modules/common/components/localized-client-link/index.tsx"],"sourcesContent":["\"use client\"\r\n\r\nimport Link from \"next/link\"\r\nimport { useParams } from \"next/navigation\"\r\nimport React from \"react\"\r\n\r\n/**\r\n * Use this component to create a Next.js `<Link />` that persists the current country code in the url,\r\n * without having to explicitly pass it as a prop.\r\n */\r\nconst LocalizedClientLink = ({\r\n  children,\r\n  href,\r\n  ...props\r\n}: {\r\n  children?: React.ReactNode\r\n  href: string\r\n  className?: string\r\n  onClick?: () => void\r\n  passHref?: true\r\n  [x: string]: any\r\n}) => {\r\n  const { countryCode } = useParams()\r\n\r\n  return (\r\n    <Link href={`/${countryCode}${href}`} {...props}>\r\n      {children}\r\n    </Link>\r\n  )\r\n}\r\n\r\nexport default LocalizedClientLink\r\n"],"names":[],"mappings":";;;;;AAEA;AACA;AAHA;;;;AAMA;;;CAGC,GACD,MAAM,sBAAsB,CAAC,EAC3B,QAAQ,EACR,IAAI,EACJ,GAAG,OAQJ;IACC,MAAM,EAAE,WAAW,EAAE,GAAG,IAAA,+IAAS;IAEjC,qBACE,8OAAC,uKAAI;QAAC,MAAM,CAAC,CAAC,EAAE,cAAc,MAAM;QAAG,GAAG,KAAK;kBAC5C;;;;;;AAGP;uCAEe","debugId":null}}]
+}
